@@ -8,7 +8,7 @@ This project is working on my account, and published it for me, through a length
 2. Go to "Project Settings" by clicking leftside gear icon
 3. Uncheck "Enable Chrome V8 runtime", Check "Show "appsscript.json" manifest file in editor"
 4. Go to "Editor" by clicking leftside "<>" icon
-5. Create `addon.gs`, `gdc.gs`, `html.gs` and `sidebar.html`, fill them with [addon](https://github.com/ChrisTorng/gd2md-html/tree/master/addon) folder's files content. (Just omit those `.js` ending)
+5. Create [`addon.gs`](https://raw.githubusercontent.com/ChrisTorng/gd2md-html/master/addon/addon.gs.js),[ `gdc.gs`](https://raw.githubusercontent.com/ChrisTorng/gd2md-html/master/addon/gdc.gs.js), [`html.gs`](https://raw.githubusercontent.com/ChrisTorng/gd2md-html/master/addon/html.gs.js) and [`sidebar.html`](https://raw.githubusercontent.com/ChrisTorng/gd2md-html/master/addon/sidebar.html) and fill with raw content
 6. "Save project"
 6. Click on top right "Deploy - Test Deployment"
 7. "Select type (gear) - Editor Add-on - + Add test - on Test document - select your testing doc - Insert - Save Test - select the saved test - Execute"
@@ -18,5 +18,4 @@ This project is working on my account, and published it for me, through a length
 ## Update script
 
 1. Update 3 `.gs` and 1 `.html` manually
-2. "Save project"
-3. Refresh the target doc's page, reopen this add-on
+2. Go through previous step 6-9.
